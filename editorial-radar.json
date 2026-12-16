@@ -1,5 +1,39 @@
 {
   "version": 1,
-  "lastReviewedAt": null,
-  "items": []
+  "lastReviewedAt": "2026-12-16",
+  "items": [
+    {
+      "id": "remissao-mei-2027",
+      "title": "Remissão previdenciária do MEI: alcance e condições",
+      "category": "perdao",
+      "summary": "A Receita Federal e a PGFN informam a remissão da contribuição previdenciária do MEI vencida até 13/10/2026 (em regra, competências até agosto/2026), com juros e multas respectivos. Não abrange ICMS ou ISS. A aplicação começa em 01/01/2027; dívidas e parcelamentos continuam válidos até o fim de 2026. Segundo a Receita, quem continuar MEI deve pagar pontualmente o DAS das competências janeiro a junho de 2027 para manter a remissão. Ações judiciais exigem desistência/renúncia e requerimento específico. Alterações cadastrais retroativas podem afetar o enquadramento exigido. Valores pagos não são devolvidos; a entrega DASN continua obrigatória. Não há garantia de perdão individual: confira seu caso nos portais oficiais. Este artigo não afirma perdão ou dispensa da MAED.",
+      "sourceUrl": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/perdao-das-dividas-do-mei-sera-automatico-nao-e-preciso-fazer-pedido",
+      "additionalSources": [
+        "https://www.gov.br/pgfn/pt-br/servicos/perguntas-frequentes/perguntas-frequentes-perdao-do-mei",
+        "https://legis.senado.gov.br/norma/44276013/publicacao/44280206"
+      ],
+      "reviewedAt": "2026-12-16",
+      "reviewedBy": "Fontes conferidas pelo assistente; publicação autorizada pelo responsável pelo Jarvis MEI",
+      "publishedAt": "2026-12-16",
+      "validFrom": "2026-12-16",
+      "expiresAt": "2027-01-15",
+      "status": "published"
+    },
+    {
+      "id": "limites-condicionados-2027-2028",
+      "title": "Limites futuros do MEI comum: previstos e condicionados",
+      "category": "legislacao",
+      "summary": "A LC 238/2026 prevê R$ 110.000 para 2027 e R$ 140.000 para 2028. No ano de abertura, prevê R$ 9.166,67 por mês em 2027 e R$ 11.666,67 em 2028, incluindo frações de mês como mês inteiro. Os arts. 2, 3 e 10 condicionam a ampliação à consideração da renúncia de receita na LOA dos exercícios de 2027 a 2029. Essa condição não foi verificada nesta revisão: não trate estes limites como vigentes. O Jarvis não os aplica automaticamente aos cálculos nem ao MEI caminhoneiro. Para 2026, a referência revisada continua R$ 81.000 para MEI comum, com proporcionalidade de R$ 6.750 por mês de atividade.",
+      "sourceUrl": "https://legis.senado.gov.br/norma/44276013/publicacao/44280206",
+      "additionalSources": [
+        "https://www.gov.br/memp/pt-br/teto-do-mei"
+      ],
+      "reviewedAt": "2026-12-16",
+      "reviewedBy": "Fontes conferidas pelo assistente; publicação autorizada pelo responsável pelo Jarvis MEI",
+      "publishedAt": "2026-12-16",
+      "validFrom": "2026-12-16",
+      "expiresAt": "2027-01-15",
+      "status": "published"
+    }
+  ]
 }
